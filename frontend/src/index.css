@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-paper text-spruce font-body antialiased;
+}
+
+/* Every figure in the report reads like a ledger entry */
+.ledger-num {
+  @apply font-ledger tabular-nums;
+}
+
+.note-rule {
+  @apply border-t border-hairline;
+}
+
+.card {
+  @apply bg-panel border border-hairline rounded-lg;
+}
+
+:focus-visible {
+  outline: 2px solid #b8742c;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
